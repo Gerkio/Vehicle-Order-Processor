@@ -1,0 +1,5 @@
+{
+  "name": "PDF Vehicle Order Processor",
+  "description": "An application to extract data from 'Price Order Confirmation' and 'Options Report' PDFs, merge the information, allow for review and editing, and generate a final unified PDF document.",
+  "requestFramePermissions": []
+}
